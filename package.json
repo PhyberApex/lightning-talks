@@ -19,6 +19,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "catalog:",
+    "@slidev/addon-comark": "catalog:",
     "@slidev/theme-default": "catalog:",
     "@types/node": "catalog:",
     "@types/prompts": "catalog:",

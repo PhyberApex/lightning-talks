@@ -32,6 +32,7 @@ allowBuilds:
 catalog:
   '@antfu/eslint-config': ^10.0.0
   '@iconify/json': ^2.2.509
+  '@slidev/addon-comark': ^53.0.0
   '@slidev/cli': ^53.0.0
   '@slidev/client': ^53.0.0
   '@slidev/theme-default': ^0.25.0
