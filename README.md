@@ -2,7 +2,7 @@
 
 # Lightning Talks
 
-These are the presentations from the _Lightning Talks_ series by @PhyberApex.
+These are the presentations from the _Lightning Talks_ series by [@PhyberApex](https://phyberapex.de).
 
 <!-- talks:start -->
 | Topic                                              | Date       | Live                                                                                     | Tags           |
