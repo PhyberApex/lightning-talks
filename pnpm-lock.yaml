@@ -218,7 +218,7 @@ catalogs:
       version: 3.0.8
     axios:
       specifier: ^1.7.4
-      version: 1.22.0
+      version: 1.23.0
     eslint:
       specifier: ^10.0.0
       version: 10.17.0
@@ -355,7 +355,7 @@ importers:
         version: 53.5.2(@nuxt/kit@3.21.11)(@oxc-project/types@0.162.0)(@slidev/addon-comark@53.5.2(@nuxt/kit@3.21.11)(@oxc-project/types@0.162.0)(@types/markdown-it@14.2.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(markdown-it@15.0.3)(mermaid@12.4.1)(monaco-editor@0.58.0)(rolldown@1.5.0)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(lightningcss@1.33.0)(markdown-it@15.0.3)(mermaid@12.4.1)(monaco-editor@0.58.0)(oxc-parser@0.153.0)(playwright-chromium@1.66.1)(postcss@8.5.35)(rolldown@1.5.0)(srvx@1.0.8)(tsx@4.23.16)(typescript@6.0.3)
       axios:
         specifier: 'catalog:'
-        version: 1.22.0(debug@4.4.3)
+        version: 1.23.0(debug@4.4.3)
       playwright-chromium:
         specifier: 'catalog:'
         version: 1.66.1
@@ -2539,8 +2539,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   balanced-match@4.0.4:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
@@ -8951,7 +8951,7 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.22.0(debug@4.4.3):
+  axios@1.23.0(debug@4.4.3):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3)
       form-data: 4.0.6
