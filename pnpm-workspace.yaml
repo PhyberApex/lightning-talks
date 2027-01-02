@@ -34,7 +34,7 @@ catalog:
   '@iconify/json': ^2.2.509
   '@slidev/addon-comark': ^53.0.0
   '@slidev/cli': ^53.0.0
-  '@slidev/client': ^53.0.0
+  '@slidev/client': ^54.0.0
   '@slidev/theme-default': ^0.25.0
   '@slidev/theme-seriph': 0.25.0
   '@slidev/types': ^53.0.0
